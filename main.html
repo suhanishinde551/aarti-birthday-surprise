@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center">
+
+  <h2>Blow the candle 🎂</h2>
+  <video autoplay loop muted class="cake">
+  <source src="gif/cake.mp4" type="video/mp4">
+</video>
+  <button onclick="start()">Blow 💨</button>
+  <button onclick="openGallery()">📸 Memories</button>
+
+  <audio id="song" src="music/birthday.mpeg"></audio>
+<audio id="dedicatedSong" src="music/special.mpeg"></audio>
+<audio id="memorySong" src="music/memory.mpeg"></audio>
+
+
+</div>
+</div>  <!-- center div ends -->
+
+
+<!-- 💌 LETTER -->
+<div id="letter" style="display:none;">
+  <div class="card">
+    <h2>💖 For You 💖</h2>
+    <p>Hey Aartu!
+
+Do you remember the first day we met in the 1st-year FPL lab?
+Who knew that sharing our silly little secrets that day would turn into the most amazing friendship ever! From that moment, 
+it felt like we were meant to share EVERYTHING—our laughter, our gossip, even our exam panic 😆.
+In 2nd year, when you came onto my route,
+life suddenly got way more fun! Our daily walks to college, 
+the evenings sipping tea while talking non-stop, it honestly feels like time just flies when we’re together. 
+And the exams! Oh my god, how can I forget those crazy exam days? Copying (oops 😜),
+checking how much syllabus we covered, motivating each other—it became our little ritual.
+After exams, our temple trips, our favorite pani puri, those paneer dinners, and our 3 a.m. gossip marathons in your room… yaar, 
+these moments are etched in my heart forever. Honestly, it’s impossible to think of college without you by my side.
+Aartu, you’ve become so, so close to me. Promise me you’ll never leave me at any cost, okay? Let’s stay besties forever, 
+share all our secrets, our laughter, and maybe even more 3 a.m. gossip sessions 😂. You’re not just my friend—you’re my soul sister, 
+my partner in crime, my Aaru meri jaan.
+
+Forever & always,
+Suhani 💖</p>
+    <button onclick="closeLetter()">Close 💌</button>
+  </div>
+</div>
+
+<div id="specialLetter" style="display:none;">
+  <div class="card">
+    <h2>💖 Just For You 💖</h2>
+    <p>
+      This song is not just a song 🎶  
+      It reminds me of YOU 🥺💖  
+      
+      Every moment with you is special ✨  
+      And I just want to say…  
+      
+     
+      Hey My Jaan 💖,
+
+You know this song… yeah, “Kitne phool dekhe maine, tere jaisa koi dekha hi nahi” 🌸✨?
+That’s literally you. No one can ever compete with your crazy energy, 
+your unstoppable laughter, and that weird way you make even boring things fun 😤💖.
+Sometimes I wonder… how did I get so lucky to have a friend like you?
+A friend who can make me laugh so hard I almost cry,
+who can roast me mercilessly and still be my emotional support in the same breath 😭😂.
+I know one thing for sure — you’re my forever partner-in-crime, my human Wi-Fi when I need connection,
+and my best drama buddy 🎭💫.
+So here’s the truth, Aartu: you are one-of-a-kind, totally irreplaceable, and ridiculously amazing, 
+and if the world doesn’t get it… well, tough luck for them 😎💖.
+Every time this song plays, I hope it reminds you how much you mean to me, 
+and makes you smile like only you can 😭✨.
+
+Love always,
+Your forever chaotic, dramatic, and slightly obsessed friend 🥹💖
+ Now listen this song and smile okay? 😤💖
+    </p>
+
+    <button onclick="closeSpecial()">Close 💌</button>
+  </div>
+</div>
+
+<!-- 🎆 CELEBRATION -->
+<div id="celebration" style="display:none;">
+  <div class="balloons"></div>
+  <div class="crackers"></div>
+</div>
+<!-- 🎵 SONG CONTROL -->
+<div id="controls" style="display:none;">
+  <button onclick="playSpecial()">💖 Dedicated Song</button>
+  <button onclick="stopAll()">⛔ Stop</button>
+</div>
+
+<!-- 📸 GALLERY -->
+<div class="gallery">
+  <h2>Scroll Down 👇
+      Your Best Photos 💖 
+      
+
+  </h2>
+
+    <img src="photos/1.jpeg" class="photo">
+    <img src="photos/4.jpeg" class="photo">
+    <img src="photos/7.jpeg" class="photo">
+    <img src="photos/8.jpeg" class="photo">
+    <img src="photos/10.jpeg" class="photo">
+    <img src="photos/13.jpeg" class="photo">
+    <img src="photos/5.jpeg" class="photo">
+    <img src="photos/12.jpeg" class="photo">
+    
+
+</div>
+
+<!-- 💖 POPUP GALLERY -->
+<div id="galleryPopup" style="display:none;">
+  <h2>Memories 💖</h2>
+
+  <!-- Use a container for both images/videos -->
+  <div id="galleryContent">
+    <img id="galleryImg" src="photos/3.jpeg" width="250">
+  </div>
+
+  <br><br>
+
+  <button onclick="prev()">⬅️</button>
+  <button onclick="next()">➡️</button>
+  <button onclick="closeGallery()">❌ Close</button>
+</div>
+
+  <h2>Memories 💖</h2>
+
+  <img id="galleryImg" src="photos/3.jpeg" width="250">
+
+  <br><br>
+<button onclick="openGallery()">📸 Memories</button>
+  <button onclick="prev()">⬅️</button>
+  <button onclick="next()">➡️</button>
+  <button onclick="closeGallery()">❌ Close</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center">
+  <video autoplay loop muted class="gif">
+  <source src="gif/intro.mp4" type="video/mp4">
+</video>
+
+  <h2 id="text"></h2>
+
+  <button onclick="yes()">YES 💖</button>
+  <button onclick="no()">NO 😤</button>
+</div>
+
+<script>
+let msg = "Do you want the surprise Aarti? 💖";
+let i = 0;
+
+function typing(){
+  if(i < msg.length){
+    document.getElementById("text").innerHTML += msg.charAt(i);
+    i++;
+    setTimeout(typing,50);
+  }
+}
+typing();
+
+function yes(){
+  window.location.href="main.html";
+}
+function no(){
+  window.location.href="no.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center">
+  <video autoplay loop muted class="gif">
+  <source src="gif/sad.mp4" type="video/mp4">
+</video>
+
+  <h2 id="text2"></h2>
+
+  <button onclick="go()">OKAY SAY YES 😤</button>
+</div>
+
+<script>
+let msg2="Fatke Bhetyal Makde Gaap Yes Mann 😭 Say YES!!! 💖";
+let j=0;
+
+function typing2(){
+  if(j<msg2.length){
+    document.getElementById("text2").innerHTML+=msg2.charAt(j);
+    j++;
+    setTimeout(typing2,50);
+  }
+}
+typing2();
+
+function go(){
+  window.location.href="index.html";
+}
+</script>
+
+</body>
+</html>
